@@ -1,0 +1,194 @@
+[
+  {
+    "id": "kb-001",
+    "title": "Foundation depth vs ecological disturbance limit",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Adopt a stepped foundation design that limits soil disturbance to 1.8m while achieving structural bearing at 2.5m through pile or raft extension below the disturbance zone. Commission a geotechnical report to validate the hybrid approach.",
+    "source": "Hans Moor Architects — structural/environmental coordination guide (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-002",
+    "title": "Distribution board size mismatch",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Relocate the distribution board to a dedicated plant room with 2m clearance on all sides. Specify a floor-standing 400A panel with adequate ventilation per BS 7671. Update electrical drawings and architectural floor plan simultaneously.",
+    "source": "Past case — commercial retrofit (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-003",
+    "title": "Glazing U-value vs budget constraint",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Specify triple-glazed units only on north and west elevations where heat loss is greatest; use double-glazed high-performance units elsewhere. This achieves 80% of the thermal benefit at 60% of the cost premium.",
+    "source": "Client sustainability brief (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-004",
+    "title": "Roof drainage capacity dispute",
+    "conflict_type": "fragmented specs",
+    "resolution_text": "Reconcile rainfall intensity data (1-in-100 year + 40% climate change allowance) with hydraulic calculations. Increase gutter size to 200mm and add secondary overflow routes. Document assumptions in the drainage strategy.",
+    "source": "Building Regulations Part H guidance",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-005",
+    "title": "Acoustic partition rating disagreement",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Hold a joint review between architect and acoustic consultant before finalising wall build-ups. Target Rw 52dB for party walls; specify resilient bars and staggered studs. Issue a single coordinated specification sheet.",
+    "source": "RIBA Plan of Work stage gate (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-006",
+    "title": "Fire escape width vs planning setback",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Explore an alternative escape route via an internal protected corridor rather than external stair encroaching on the planning setback. Submit a minor amendment to planning if the internal route cannot achieve compliance.",
+    "source": "Approved Document B — means of escape",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-007",
+    "title": "Biodiversity net gain vs car parking",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Reduce surface parking by 15% and introduce permeable paving with integrated rain gardens on the boundary. Offset remaining biodiversity deficit with off-site habitat banking per the BNG metric.",
+    "source": "Environment Act 2021 BNG guidance (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-008",
+    "title": "MEP ceiling void depth conflict",
+    "conflict_type": "fragmented specs",
+    "resolution_text": "Run a clash-detection workshop with MEP and structural teams. Raise floor-to-ceiling height by 150mm on levels 2–4 or route services through a raised access floor zone. Freeze ceiling zone heights in a shared BIM model.",
+    "source": "Hans Moor Architects BIM protocol (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-009",
+    "title": "Concrete mix vs embodied carbon target",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Substitute 50% GGBS cement replacement in non-structural elements and 30% in structural frames. Verify early-strength requirements with the structural engineer before procurement.",
+    "source": "RICS embodied carbon briefing (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-010",
+    "title": "Accessible ramp gradient dispute",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Maximum ramp gradient is 1:20 for new builds per Part M. If site levels prevent compliance, install a platform lift as an alternative accessible route and document the Part M exception justification.",
+    "source": "Approved Document M",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-011",
+    "title": "Façade material lead time vs programme",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Identify a secondary façade material with equivalent aesthetic and performance but shorter lead time. Procure long-lead items under early works contract while design is finalised.",
+    "source": "Past case — residential tower (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-012",
+    "title": "Flood risk floor level disagreement",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Set finished floor level at least 300mm above the design flood level including climate change allowance. If this conflicts with access requirements, incorporate a flood-resistant ground floor with sacrificial fit-out.",
+    "source": "Environment Agency flood risk guidance",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-013",
+    "title": "Daylight factor vs privacy screening",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Use perforated metal screening with 40% open area to balance privacy and daylight. Model in daylight simulation software to confirm minimum 2% average daylight factor in habitable rooms.",
+    "source": "Hans Moor Architects daylight study template (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-014",
+    "title": "Structural grid vs modular unit size",
+    "conflict_type": "fragmented specs",
+    "resolution_text": "Align structural grid to modular unit dimensions (e.g. 3.6m x 7.2m bay) to avoid non-standard modules. Adjust grid once at concept stage rather than during detailed design.",
+    "source": "Modular construction handbook (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-015",
+    "title": "Ventilation rate vs energy target",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Implement mechanical ventilation with heat recovery (MVHR) achieving 8 l/s/person while maintaining EPC A rating. Use demand-controlled ventilation in low-occupancy zones.",
+    "source": "Part F ventilation guidance",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-016",
+    "title": "Retaining wall height vs tree protection",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Reduce retaining wall height by regrading the landscape and use a gabion wall with root-friendly footing design beyond the tree protection zone (TPZ). Obtain arboricultural sign-off.",
+    "source": "BS 5837 tree protection (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-017",
+    "title": "Lift shaft size vs core efficiency",
+    "conflict_type": "fragmented specs",
+    "resolution_text": "Specify a machine-room-less (MRL) lift to reduce shaft dimensions by 0.5m. Confirm capacity requirements with occupancy calculations before freezing core layout.",
+    "source": "CIBSE Guide D (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-018",
+    "title": "Insulation thickness vs window reveal depth",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Use external wall insulation (EWI) system to achieve U-value 0.18 W/m²K without reducing window reveal depth. Coordinate window schedule with insulation build-up at junction details.",
+    "source": "Retrofit coordination guide (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-019",
+    "title": "Sewer connection depth vs basement excavation",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Use a pumped discharge system if basement excavation would breach the sewer invert level. Obtain Thames Water build-over/near agreement before basement design is frozen.",
+    "source": "Building Regulations Part H",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-020",
+    "title": "Solar panel loading vs roof structure",
+    "conflict_type": "spec mismatch",
+    "resolution_text": "Commission a structural assessment for additional 0.5 kN/m² PV loading. Strengthen rafters or reduce panel coverage to stay within existing capacity. Document in the structural engineers certificate.",
+    "source": "MCS installation standard (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-021",
+    "title": "Cycle storage vs entrance prominence",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Provide secure cycle storage meeting London Plan standards (1 space per 2 units) in a visible but subordinate location adjacent to the main entrance. Use Sheffield stands with canopy cover.",
+    "source": "London Plan Policy T5 (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-022",
+    "title": "Party wall agreement vs excavation programme",
+    "conflict_type": "sequential collaboration gap",
+    "resolution_text": "Serve Party Wall notices 2 months before excavation. Sequence works to minimise vibration impact. Appoint an agreed surveyor if adjoining owners do not consent within 14 days.",
+    "source": "Party Wall etc. Act 1996",
+    "is_mock": "false"
+  },
+  {
+    "id": "kb-023",
+    "title": "Waterproofing warranty vs drainage design",
+    "conflict_type": "fragmented specs",
+    "resolution_text": "Design dual-layer waterproofing (membrane + cavity drain) for Grade 3 basements. Ensure drainage discharge points are accessible for maintenance to satisfy warranty provider requirements.",
+    "source": "BS 8102 waterproofing (mock)",
+    "is_mock": "true"
+  },
+  {
+    "id": "kb-024",
+    "title": "Heritage façade retention vs thermal upgrade",
+    "conflict_type": "structural vs environmental",
+    "resolution_text": "Retain heritage façade elements and improve thermal performance with internal insulation using breathable materials (e.g. wood fibre). Obtain listed building consent for any visible changes.",
+    "source": "Historic England retrofit guidance (mock)",
+    "is_mock": "true"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "element": "Foundation Depth",
+    "domain": "Structural",
+    "role_a": "Architect",
+    "text_a": "Foundation depth of 2.5m required for bearing capacity on soft clay",
+    "role_b": "Urban Planner",
+    "text_b": "Maximum soil disturbance depth of 1.8m due to root protection zone",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Distribution Board",
+    "domain": "Electrical",
+    "role_a": "Architect",
+    "text_a": "Small wall-mounted electrical box in the lobby cupboard",
+    "role_b": "Urban Planner",
+    "text_b": "Floor-standing 400A panel requiring 2m clearance on all sides",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Glazing Specification",
+    "domain": "Environmental",
+    "role_a": "Architect",
+    "text_a": "Triple-glazed units U-value 0.8 W/m²K on all elevations",
+    "role_b": "Urban Planner",
+    "text_b": "Double-glazed units U-value 1.4 W/m²K to meet budget constraints",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Roof Drainage",
+    "domain": "Drainage",
+    "role_a": "Architect",
+    "text_a": "150mm gutter capacity based on 5 l/s/m² rainfall intensity",
+    "role_b": "Urban Planner",
+    "text_b": "200mm gutter required for 1-in-100 year event plus climate allowance",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Party Wall",
+    "domain": "Acoustic",
+    "role_a": "Architect",
+    "text_a": "Standard stud partition Rw 40dB between apartments",
+    "role_b": "Urban Planner",
+    "text_b": "Enhanced acoustic partition Rw 52dB required per planning condition",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Fire Escape Stair",
+    "domain": "Fire Safety",
+    "role_a": "Architect",
+    "text_a": "External escape stair 1200mm wide on south elevation",
+    "role_b": "Urban Planner",
+    "text_b": "External stair encroaches 1.2m into planning setback — not permitted",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Car Parking",
+    "domain": "Planning",
+    "role_a": "Architect",
+    "text_a": "40 surface parking spaces as per brief",
+    "role_b": "Urban Planner",
+    "text_b": "Maximum 25 spaces; biodiversity net gain requires green boundary treatment",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Ceiling Void",
+    "domain": "MEP",
+    "role_a": "Architect",
+    "text_a": "Ceiling void depth 300mm throughout office floors",
+    "role_b": "Urban Planner",
+    "text_b": "MEP services require minimum 450mm void for ductwork and cable trays",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Concrete Specification",
+    "domain": "Structural",
+    "role_a": "Architect",
+    "text_a": "C40/50 concrete mix for all structural elements",
+    "role_b": "Urban Planner",
+    "text_b": "C32/40 with 50% GGBS replacement to meet embodied carbon target",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Accessible Ramp",
+    "domain": "Accessibility",
+    "role_a": "Architect",
+    "text_a": "External ramp at 1:15 gradient to main entrance",
+    "role_b": "Urban Planner",
+    "text_b": "Maximum gradient 1:20 per Part M — platform lift may be required",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Façade Cladding",
+    "domain": "Architectural",
+    "role_a": "Architect",
+    "text_a": "Natural stone cladding with 16-week lead time",
+    "role_b": "Urban Planner",
+    "text_b": "Programme requires materials with maximum 8-week lead time",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Finished Floor Level",
+    "domain": "Flood Risk",
+    "role_a": "Architect",
+    "text_a": "Ground floor at existing site level +150mm",
+    "role_b": "Urban Planner",
+    "text_b": "FFL must be +450mm above design flood level per EA guidance",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Window Screening",
+    "domain": "Planning",
+    "role_a": "Architect",
+    "text_a": "Solid privacy screens on all bedroom windows facing the street",
+    "role_b": "Urban Planner",
+    "text_b": "Planning requires minimum 2% daylight factor — solid screens not acceptable",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Structural Grid",
+    "domain": "Structural",
+    "role_a": "Architect",
+    "text_a": "7.5m x 9m structural grid for flexibility",
+    "role_b": "Urban Planner",
+    "text_b": "Modular units require 3.6m x 7.2m grid alignment",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Ventilation Strategy",
+    "domain": "Environmental",
+    "role_a": "Architect",
+    "text_a": "Natural ventilation with openable windows achieving 10 l/s/person",
+    "role_b": "Urban Planner",
+    "text_b": "MVHR system required for EPC A rating with 8 l/s/person",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Retaining Wall",
+    "domain": "Landscape",
+    "role_a": "Architect",
+    "text_a": "3.5m high reinforced concrete retaining wall on north boundary",
+    "role_b": "Urban Planner",
+    "text_b": "Maximum 2m retaining structure within tree protection zone",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Lift Core",
+    "domain": "Vertical Circulation",
+    "role_a": "Architect",
+    "text_a": "Conventional lift shaft 2.4m x 2.1m with machine room above",
+    "role_b": "Urban Planner",
+    "text_b": "MRL lift in 1.9m x 1.8m shaft to maximise lettable area",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "External Wall Insulation",
+    "domain": "Thermal",
+    "role_a": "Architect",
+    "text_a": "100mm internal insulation to achieve U-value 0.18 W/m²K",
+    "role_b": "Urban Planner",
+    "text_b": "External wall insulation preferred to maintain window reveal depths",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Basement Depth",
+    "domain": "Drainage",
+    "role_a": "Architect",
+    "text_a": "Basement excavation to 4.0m below ground level",
+    "role_b": "Urban Planner",
+    "text_b": "Public sewer invert at 3.2m — basement must not breach without pumped discharge",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Solar PV Array",
+    "domain": "Energy",
+    "role_a": "Architect",
+    "text_a": "Full roof coverage with PV panels for net zero target",
+    "role_b": "Urban Planner",
+    "text_b": "Existing roof structure rated for 0.3 kN/m² — additional assessment needed for full coverage",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Cycle Storage",
+    "domain": "Planning",
+    "role_a": "Architect",
+    "text_a": "10 cycle spaces in basement car park",
+    "role_b": "Urban Planner",
+    "text_b": "London Plan requires 1 space per 2 units — 30 spaces needed, visible from entrance",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Excavation Programme",
+    "domain": "Construction",
+    "role_a": "Architect",
+    "text_a": "Basement excavation to commence in month 3 of programme",
+    "role_b": "Urban Planner",
+    "text_b": "Party wall notices require 2-month notice period before excavation",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Basement Waterproofing",
+    "domain": "Structural",
+    "role_a": "Architect",
+    "text_a": "Single membrane tanking system for Grade 3 basement",
+    "role_b": "Urban Planner",
+    "text_b": "Warranty provider requires dual-layer system with maintainable cavity drain",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Heritage Façade",
+    "domain": "Conservation",
+    "role_a": "Architect",
+    "text_a": "Retain existing brick façade with no internal modifications",
+    "role_b": "Urban Planner",
+    "text_b": "Internal insulation required to meet thermal regulations for conversion",
+    "expected_conflict": true,
+    "expected_method": "semantic"
+  },
+  {
+    "element": "Building Height",
+    "domain": "Planning",
+    "role_a": "Architect",
+    "text_a": "Building height 18m (6 storeys) as per design brief",
+    "role_b": "Urban Planner",
+    "text_b": "Planning permission granted for maximum 15m (5 storeys)",
+    "expected_conflict": true,
+    "expected_method": "rule"
+  },
+  {
+    "element": "Lobby Flooring",
+    "domain": "Interior",
+    "role_a": "Architect",
+    "text_a": "Polished concrete floor finish in main lobby",
+    "role_b": "Urban Planner",
+    "text_b": "Polished concrete floor finish in main lobby",
+    "expected_conflict": false,
+    "expected_method": null
+  },
+  {
+    "element": "Main Entrance Doors",
+    "domain": "Architectural",
+    "role_a": "Architect",
+    "text_a": "Double automatic sliding doors 1800mm wide",
+    "role_b": "Urban Planner",
+    "text_b": "Double automatic sliding doors 1800mm wide",
+    "expected_conflict": false,
+    "expected_method": null
+  },
+  {
+    "element": "Reception Desk",
+    "domain": "Interior",
+    "role_a": "Architect",
+    "text_a": "Curved reception desk in natural oak veneer",
+    "role_b": "Urban Planner",
+    "text_b": "Curved reception desk in natural oak veneer",
+    "expected_conflict": false,
+    "expected_method": null
+  },
+  {
+    "element": "Landscaping Scheme",
+    "domain": "Landscape",
+    "role_a": "Architect",
+    "text_a": "Native planting with rain gardens along southern boundary",
+    "role_b": "Urban Planner",
+    "text_b": "Native planting with rain gardens along southern boundary",
+    "expected_conflict": false,
+    "expected_method": null
+  },
+  {
+    "element": "Wayfinding Signage",
+    "domain": "Interior",
+    "role_a": "Architect",
+    "text_a": "Braille and tactile signage at all floor levels",
+    "role_b": "Urban Planner",
+    "text_b": "Braille and tactile signage at all floor levels",
+    "expected_conflict": false,
+    "expected_method": null
+  }
+]
